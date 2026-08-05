@@ -108,3 +108,10 @@ Focus:
 - Multi-node deployment behind Nginx
 - Prometheus & Grafana Monitoring
 - Performance Benchmarking
+
+
+### Distributed Deployment
+
+The current implementation uses Redis as the shared state store and Lua Scripts for atomic execution.
+
+A future iteration will deploy multiple Spring Boot instances behind Nginx to demonstrate rate limiting across distributed application nodes.
